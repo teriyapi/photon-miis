@@ -1,0 +1,36 @@
+.splash {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: var(--bg);
+  gap: 0;
+}
+
+.splash__build-your {
+  display: flex;
+  gap: 0;
+  overflow: visible;
+}
+
+.splash__letter {
+  display: inline-block;
+}
+
+.splash__build-your svg {
+  height: 60px;
+  width: auto;
+  display: block;
+}
+
+.splash__wiz {
+  margin-top: -8px;
+  margin-left: 20px;
+}
+
+.splash__wiz svg {
+  height: 140px;
+  width: auto;
+  display: block;
+}

@@ -1,0 +1,21 @@
+<svg width="717" height="434" viewBox="0 0 717 434" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="path-1-inside-1_56_2259" fill="white">
+<path d="M600 299.167C600 133.941 466.059 0 300.833 0H0V339C0 350.046 8.95431 359 20 359H540.167C573.212 359 600 332.212 600 299.167V299.167Z"/>
+</mask>
+<path d="M600 299.167C600 133.941 466.059 0 300.833 0H0V339C0 350.046 8.95431 359 20 359H540.167C573.212 359 600 332.212 600 299.167V299.167Z" fill="#D9D9D9" stroke="black" stroke-width="80" mask="url(#path-1-inside-1_56_2259)"/>
+<rect x="-7.32051" y="-27.3205" width="109" height="210" rx="54.5" transform="matrix(-0.5 0.866025 0.866025 0.5 554.183 253.679)" fill="#D9D9D9" stroke="black" stroke-width="40"/>
+<circle cx="19.5" cy="19.5" r="19.5" transform="matrix(-1 0 0 1 576.723 281)" fill="#D9D9D9"/>
+<circle cx="19.5" cy="19.5" r="19.5" transform="matrix(-1 0 0 1 668.727 346)" fill="#D9D9D9"/>
+<rect x="-7.32051" y="-27.3205" width="109" height="210" rx="54.5" transform="matrix(-0.5 0.866025 0.866025 0.5 449.179 253.679)" fill="#D9D9D9" stroke="black" stroke-width="40"/>
+<circle cx="19.5" cy="19.5" r="19.5" transform="matrix(-1 0 0 1 471.719 281)" fill="#D9D9D9"/>
+<circle cx="19.5" cy="19.5" r="19.5" transform="matrix(-1 0 0 1 563.723 346)" fill="#D9D9D9"/>
+<rect x="-7.32051" y="-27.3205" width="109" height="210" rx="54.5" transform="matrix(-0.5 0.866025 0.866025 0.5 346.179 253.679)" fill="#D9D9D9" stroke="black" stroke-width="40"/>
+<circle cx="19.5" cy="19.5" r="19.5" transform="matrix(-1 0 0 1 368.723 281)" fill="#D9D9D9"/>
+<circle cx="19.5" cy="19.5" r="19.5" transform="matrix(-1 0 0 1 460.727 346)" fill="#D9D9D9"/>
+<rect x="-7.32051" y="-27.3205" width="109" height="210" rx="54.5" transform="matrix(-0.5 0.866025 0.866025 0.5 248.168 253.679)" fill="#D9D9D9" stroke="black" stroke-width="40"/>
+<circle cx="19.5" cy="19.5" r="19.5" transform="matrix(-1 0 0 1 270.707 281)" fill="#D9D9D9"/>
+<circle cx="19.5" cy="19.5" r="19.5" transform="matrix(-1 0 0 1 362.711 346)" fill="#D9D9D9"/>
+<rect x="-7.32051" y="-27.3205" width="109" height="210" rx="54.5" transform="matrix(-0.5 0.866025 0.866025 0.5 127.179 253.679)" fill="#D9D9D9" stroke="black" stroke-width="40"/>
+<circle cx="19.5" cy="19.5" r="19.5" transform="matrix(-1 0 0 1 149.723 281)" fill="#D9D9D9"/>
+<circle cx="19.5" cy="19.5" r="19.5" transform="matrix(-1 0 0 1 241.727 346)" fill="#D9D9D9"/>
+</svg>
